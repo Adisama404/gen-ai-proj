@@ -1,1 +1,1 @@
-https://ai-tutor-application-0t4k.bolt.host/
+An AI tutor that helps student study for exam
